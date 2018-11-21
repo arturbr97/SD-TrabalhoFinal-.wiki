@@ -3,11 +3,11 @@ Para o trabalho final da disciplina de Sistemas Distribuídos foi proposto a cri
 
 Além do contador de palavras a troca de informações é criptografada. O gerenciamento dos nós e da entrada de dados do cliente é feito através de uma interface gráfica simples e intuitiva. Também é possível ver o tempo de processamento do sistema na tela do cliente.
 
-# ARQUITETURA
+## ARQUITETURA
 <Imagem da Aquitetura>
 
-# FLUXO DE DADOS
+## FLUXO DE DADOS
 <Diagrama de Atividade>
 
-# TELAS DO SISTEMA
+## TELAS DO SISTEMA
 <Prints das telas>
